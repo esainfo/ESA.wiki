@@ -4,6 +4,6 @@ Dans ce wiki, vous retrouverez toute l'aide dont vous avez besoin.
 
 Choisissez votre page d'aceuil
 
-Prof
+[[Prof|Prof]]
 
-Membre de l'équipe
+[[my internal link|internal-ref]]
