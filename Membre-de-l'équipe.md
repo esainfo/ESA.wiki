@@ -2,4 +2,4 @@ Cette page regroupe toutes les pages qui concernent l'équipe de support techniq
 Tâches
 Règlements
 Zuludesk
-Redémarrer
+Redémarrer[[Responsabilités]]
