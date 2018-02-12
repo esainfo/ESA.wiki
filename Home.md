@@ -7,4 +7,4 @@ Choisissez votre page d'aceuil
 [[Prof|Prof]]
 
 [[my internal link|internal-ref]]
-[Membre de l'équipe]
+[[Membre de l'équipe]]
